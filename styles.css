@@ -1,0 +1,130 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+}
+
+/* DARK BUTTON */
+.dark-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 50%;
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.dark-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    margin: auto;
+    color: white;
+}
+
+/* INPUT BOX */
+.input-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: black;
+}
+
+/* INPUTS */
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* BUTTON */
+button {
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* SEARCH */
+#search {
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+/* TASK */
+.task {
+    background: white;
+    color: black;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* PRIORITY */
+.high { border-left: 5px solid red; }
+.medium { border-left: 5px solid orange; }
+.low { border-left: 5px solid green; }
+
+/* COMPLETED */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+}
+
+.dark .task,
+.dark .input-box {
+    background: #1e1e2f;
+    color: white;
+}
+
+.dark input {
+    background: #2c2c3e;
+    color: white;
+}
+
+#welcomeUser {
+    font-size: 14px;
+}
